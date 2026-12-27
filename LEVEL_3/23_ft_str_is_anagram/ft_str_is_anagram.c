@@ -7,7 +7,7 @@ int skep_space(char c)
     return (c == ' ' || c == '\t');
 }
 
-int get_len(char *str)
+int azzi_len(char *str)
 {
     int i = 0;
 
@@ -33,7 +33,7 @@ void str_to_tolower(char **str)
 int ft_str_is_anagram(char *s1, char *s2)
 {
 
-    int len2 = get_len(s2);
+    int len2 = azzi_len(s2);
 
     str_to_tolower(&s1);
     str_to_tolower(&s2);
